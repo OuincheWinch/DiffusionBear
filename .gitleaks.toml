@@ -1,0 +1,14 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Benchmark model/prompt slugs in generated benchmark HTML and JSON data"
+paths = [
+    '''^(site|docs)/benchmark\.html$''',
+    '''^docs/Comparaison040/benchmark_data(\.m4pro_vm)?\.json$''',
+]
+regexTarget = "line"
+regexes = [
+    '''data-key="[a-z0-9._-]+"''',
+    '''"cfg_key":\s*"[a-z0-9._-]+"''',
+]
