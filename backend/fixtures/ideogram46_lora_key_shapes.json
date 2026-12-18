@@ -1,0 +1,4059 @@
+{
+  "source_files": {
+    "comfy_native": {
+      "file": "3dhardware_ideogram_4.6.safetensors",
+      "keys": {
+        "diffusion_model.layers.0.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.0.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.0.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.0.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.0.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.0.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.0.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.0.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.0.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.0.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.0.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.0.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.1.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.1.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.1.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.1.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.1.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.1.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.1.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.1.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.1.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.1.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.1.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.1.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.10.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.10.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.10.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.10.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.10.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.10.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.10.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.10.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.10.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.10.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.10.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.10.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.11.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.11.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.11.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.11.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.11.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.11.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.11.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.11.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.11.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.11.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.11.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.11.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.12.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.12.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.12.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.12.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.12.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.12.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.12.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.12.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.12.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.12.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.12.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.12.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.13.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.13.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.13.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.13.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.13.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.13.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.13.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.13.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.13.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.13.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.13.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.13.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.14.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.14.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.14.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.14.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.14.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.14.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.14.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.14.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.14.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.14.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.14.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.14.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.15.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.15.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.15.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.15.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.15.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.15.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.15.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.15.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.15.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.15.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.15.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.15.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.16.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.16.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.16.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.16.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.16.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.16.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.16.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.16.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.16.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.16.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.16.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.16.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.17.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.17.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.17.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.17.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.17.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.17.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.17.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.17.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.17.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.17.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.17.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.17.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.18.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.18.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.18.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.18.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.18.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.18.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.18.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.18.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.18.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.18.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.18.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.18.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.19.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.19.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.19.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.19.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.19.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.19.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.19.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.19.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.19.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.19.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.19.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.19.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.2.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.2.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.2.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.2.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.2.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.2.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.2.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.2.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.2.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.2.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.2.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.2.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.20.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.20.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.20.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.20.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.20.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.20.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.20.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.20.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.20.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.20.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.20.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.20.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.21.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.21.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.21.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.21.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.21.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.21.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.21.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.21.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.21.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.21.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.21.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.21.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.22.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.22.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.22.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.22.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.22.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.22.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.22.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.22.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.22.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.22.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.22.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.22.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.23.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.23.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.23.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.23.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.23.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.23.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.23.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.23.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.23.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.23.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.23.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.23.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.24.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.24.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.24.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.24.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.24.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.24.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.24.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.24.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.24.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.24.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.24.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.24.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.25.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.25.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.25.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.25.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.25.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.25.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.25.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.25.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.25.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.25.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.25.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.25.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.26.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.26.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.26.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.26.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.26.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.26.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.26.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.26.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.26.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.26.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.26.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.26.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.27.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.27.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.27.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.27.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.27.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.27.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.27.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.27.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.27.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.27.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.27.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.27.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.28.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.28.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.28.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.28.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.28.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.28.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.28.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.28.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.28.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.28.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.28.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.28.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.29.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.29.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.29.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.29.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.29.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.29.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.29.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.29.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.29.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.29.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.29.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.29.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.3.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.3.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.3.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.3.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.3.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.3.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.3.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.3.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.3.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.3.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.3.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.3.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.30.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.30.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.30.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.30.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.30.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.30.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.30.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.30.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.30.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.30.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.30.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.30.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.31.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.31.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.31.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.31.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.31.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.31.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.31.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.31.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.31.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.31.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.31.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.31.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.32.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.32.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.32.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.32.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.32.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.32.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.32.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.32.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.32.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.32.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.32.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.32.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.33.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.33.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.33.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.33.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.33.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.33.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.33.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.33.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.33.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.33.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.33.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.33.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.4.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.4.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.4.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.4.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.4.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.4.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.4.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.4.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.4.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.4.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.4.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.4.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.5.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.5.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.5.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.5.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.5.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.5.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.5.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.5.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.5.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.5.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.5.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.5.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.6.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.6.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.6.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.6.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.6.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.6.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.6.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.6.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.6.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.6.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.6.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.6.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.7.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.7.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.7.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.7.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.7.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.7.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.7.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.7.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.7.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.7.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.7.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.7.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.8.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.8.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.8.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.8.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.8.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.8.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.8.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.8.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.8.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.8.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.8.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.8.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.9.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "diffusion_model.layers.9.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "diffusion_model.layers.9.attention.o.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.9.attention.o.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.9.attention.qkv.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.9.attention.qkv.lora_B.weight": [
+          13824,
+          32
+        ],
+        "diffusion_model.layers.9.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.9.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "diffusion_model.layers.9.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "diffusion_model.layers.9.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "diffusion_model.layers.9.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "diffusion_model.layers.9.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ]
+      }
+    },
+    "diffusers_peft": {
+      "file": "ideogram-4.6-yarn-art-lora.safetensors",
+      "keys": {
+        "transformer.final_layer.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.final_layer.adaln_modulation.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.0.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.0.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.0.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.0.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.0.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.0.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.0.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.0.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.0.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.0.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.0.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.0.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.0.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.0.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.0.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.0.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.1.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.1.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.1.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.1.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.1.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.1.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.1.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.1.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.1.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.1.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.1.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.1.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.1.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.1.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.1.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.1.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.10.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.10.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.10.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.10.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.10.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.10.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.10.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.10.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.10.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.10.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.10.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.10.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.10.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.10.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.10.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.10.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.11.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.11.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.11.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.11.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.11.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.11.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.11.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.11.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.11.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.11.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.11.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.11.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.11.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.11.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.11.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.11.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.12.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.12.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.12.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.12.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.12.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.12.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.12.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.12.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.12.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.12.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.12.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.12.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.12.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.12.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.12.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.12.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.13.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.13.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.13.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.13.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.13.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.13.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.13.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.13.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.13.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.13.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.13.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.13.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.13.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.13.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.13.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.13.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.14.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.14.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.14.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.14.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.14.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.14.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.14.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.14.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.14.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.14.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.14.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.14.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.14.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.14.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.14.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.14.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.15.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.15.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.15.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.15.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.15.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.15.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.15.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.15.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.15.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.15.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.15.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.15.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.15.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.15.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.15.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.15.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.16.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.16.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.16.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.16.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.16.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.16.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.16.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.16.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.16.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.16.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.16.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.16.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.16.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.16.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.16.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.16.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.17.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.17.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.17.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.17.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.17.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.17.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.17.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.17.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.17.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.17.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.17.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.17.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.17.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.17.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.17.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.17.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.18.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.18.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.18.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.18.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.18.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.18.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.18.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.18.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.18.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.18.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.18.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.18.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.18.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.18.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.18.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.18.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.19.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.19.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.19.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.19.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.19.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.19.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.19.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.19.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.19.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.19.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.19.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.19.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.19.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.19.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.19.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.19.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.2.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.2.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.2.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.2.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.2.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.2.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.2.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.2.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.2.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.2.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.2.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.2.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.2.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.2.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.2.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.2.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.20.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.20.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.20.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.20.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.20.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.20.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.20.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.20.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.20.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.20.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.20.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.20.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.20.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.20.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.20.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.20.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.21.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.21.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.21.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.21.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.21.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.21.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.21.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.21.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.21.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.21.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.21.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.21.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.21.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.21.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.21.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.21.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.22.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.22.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.22.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.22.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.22.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.22.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.22.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.22.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.22.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.22.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.22.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.22.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.22.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.22.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.22.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.22.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.23.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.23.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.23.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.23.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.23.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.23.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.23.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.23.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.23.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.23.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.23.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.23.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.23.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.23.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.23.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.23.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.24.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.24.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.24.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.24.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.24.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.24.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.24.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.24.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.24.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.24.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.24.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.24.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.24.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.24.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.24.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.24.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.25.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.25.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.25.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.25.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.25.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.25.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.25.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.25.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.25.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.25.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.25.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.25.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.25.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.25.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.25.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.25.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.26.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.26.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.26.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.26.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.26.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.26.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.26.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.26.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.26.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.26.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.26.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.26.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.26.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.26.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.26.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.26.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.27.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.27.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.27.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.27.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.27.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.27.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.27.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.27.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.27.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.27.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.27.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.27.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.27.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.27.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.27.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.27.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.28.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.28.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.28.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.28.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.28.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.28.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.28.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.28.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.28.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.28.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.28.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.28.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.28.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.28.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.28.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.28.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.29.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.29.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.29.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.29.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.29.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.29.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.29.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.29.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.29.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.29.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.29.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.29.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.29.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.29.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.29.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.29.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.3.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.3.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.3.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.3.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.3.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.3.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.3.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.3.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.3.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.3.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.3.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.3.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.3.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.3.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.3.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.3.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.30.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.30.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.30.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.30.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.30.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.30.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.30.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.30.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.30.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.30.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.30.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.30.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.30.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.30.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.30.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.30.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.31.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.31.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.31.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.31.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.31.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.31.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.31.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.31.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.31.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.31.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.31.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.31.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.31.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.31.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.31.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.31.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.32.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.32.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.32.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.32.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.32.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.32.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.32.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.32.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.32.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.32.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.32.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.32.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.32.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.32.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.32.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.32.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.33.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.33.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.33.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.33.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.33.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.33.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.33.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.33.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.33.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.33.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.33.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.33.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.33.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.33.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.33.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.33.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.4.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.4.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.4.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.4.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.4.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.4.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.4.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.4.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.4.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.4.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.4.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.4.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.4.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.4.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.4.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.4.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.5.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.5.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.5.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.5.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.5.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.5.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.5.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.5.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.5.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.5.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.5.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.5.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.5.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.5.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.5.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.5.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.6.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.6.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.6.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.6.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.6.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.6.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.6.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.6.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.6.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.6.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.6.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.6.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.6.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.6.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.6.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.6.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.7.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.7.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.7.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.7.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.7.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.7.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.7.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.7.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.7.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.7.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.7.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.7.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.7.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.7.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.7.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.7.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.8.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.8.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.8.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.8.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.8.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.8.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.8.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.8.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.8.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.8.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.8.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.8.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.8.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.8.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.8.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.8.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.9.adaln_modulation.lora_A.weight": [
+          32,
+          512
+        ],
+        "transformer.layers.9.adaln_modulation.lora_B.weight": [
+          18432,
+          32
+        ],
+        "transformer.layers.9.attention.to_k.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.9.attention.to_k.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.9.attention.to_out.0.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.9.attention.to_out.0.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.9.attention.to_q.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.9.attention.to_q.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.9.attention.to_v.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.9.attention.to_v.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.9.feed_forward.w1.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.9.feed_forward.w1.lora_B.weight": [
+          12288,
+          32
+        ],
+        "transformer.layers.9.feed_forward.w2.lora_A.weight": [
+          32,
+          12288
+        ],
+        "transformer.layers.9.feed_forward.w2.lora_B.weight": [
+          4608,
+          32
+        ],
+        "transformer.layers.9.feed_forward.w3.lora_A.weight": [
+          32,
+          4608
+        ],
+        "transformer.layers.9.feed_forward.w3.lora_B.weight": [
+          12288,
+          32
+        ]
+      }
+    },
+    "preciselock": {
+      "file": "ideogram-4.6-preciselock.safetensors",
+      "keys": {
+        "transformer.layers.18.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.18.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.19.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.19.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.20.attention.o.lora_A": [
+          48,
+          4608
+        ],
+        "transformer.layers.20.attention.o.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.20.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.20.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.20.feed_forward.w2.lora_A": [
+          48,
+          12288
+        ],
+        "transformer.layers.20.feed_forward.w2.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.21.attention.o.lora_A": [
+          48,
+          4608
+        ],
+        "transformer.layers.21.attention.o.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.21.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.21.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.21.feed_forward.w2.lora_A": [
+          48,
+          12288
+        ],
+        "transformer.layers.21.feed_forward.w2.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.22.attention.o.lora_A": [
+          48,
+          4608
+        ],
+        "transformer.layers.22.attention.o.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.22.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.22.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.22.feed_forward.w2.lora_A": [
+          48,
+          12288
+        ],
+        "transformer.layers.22.feed_forward.w2.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.23.attention.o.lora_A": [
+          48,
+          4608
+        ],
+        "transformer.layers.23.attention.o.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.23.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.23.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.23.feed_forward.w2.lora_A": [
+          48,
+          12288
+        ],
+        "transformer.layers.23.feed_forward.w2.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.24.attention.o.lora_A": [
+          48,
+          4608
+        ],
+        "transformer.layers.24.attention.o.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.24.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.24.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.24.feed_forward.w2.lora_A": [
+          48,
+          12288
+        ],
+        "transformer.layers.24.feed_forward.w2.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.25.attention.o.lora_A": [
+          48,
+          4608
+        ],
+        "transformer.layers.25.attention.o.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.25.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.25.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.25.feed_forward.w2.lora_A": [
+          48,
+          12288
+        ],
+        "transformer.layers.25.feed_forward.w2.lora_B": [
+          4608,
+          48
+        ],
+        "transformer.layers.26.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.26.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.27.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.27.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.28.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.28.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.29.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.29.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.30.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.30.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.31.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.31.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.32.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.32.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ],
+        "transformer.layers.33.attention.qkv.v_slice.lora_A": [
+          64,
+          4608
+        ],
+        "transformer.layers.33.attention.qkv.v_slice.lora_B": [
+          4608,
+          64
+        ]
+      }
+    }
+  }
+}

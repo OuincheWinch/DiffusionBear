@@ -1,0 +1,246 @@
+# -*- mode: gitignore; encoding: utf-8 -*-
+
+# The whole runtime data directory. The entries below it used to be listed one by one,
+# which meant anything new that landed there showed up as untracked -- that is how
+# queue_recovery.json.invalid.<ts> became a git candidate, and a stray token file would
+# have done the same. test_repo_security only audits `git ls-files`, so an untracked
+# secret there is invisible to it. Nothing in backend/data belongs in version control.
+backend/data/
+
+# ---- Secrets & local credentials (NEVER commit) ----
+backend/data/civitai_token.txt
+backend/data/hf_token.txt
+backend/data/*.token
+backend/data/*token*.txt
+**/hf_token.txt
+session.txt
+
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+venv-sdxl/
+venv-coreml/
+venv-fibo/
+venv-kokoro/
+launch_local_studio.sh
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Node / frontend ----
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ---- Generated content & runtime state ----
+backend/data/generated/
+backend/data/uploads/
+backend/data/lora_files/
+backend/data/models/
+backend/data/SDXL/
+backend/data/loras.json
+backend/data/settings.json
+backend/data/pending_queue.json
+backend/data/queue_recovery.json
+backend/data/tmp*.download
+backend/data/.tmp/
+backend/data/settings.smoketest.json
+*.raw.png
+*.download
+
+# ---- Generated content, benchmarks & marketing outputs (kept local) ----
+backend/data/benchmarks/
+test/
+comparison_12_vs_4_steps/
+wordpress_export/
+.cache/
+data/tmp/
+
+# ---- Local agent state ----
+.opencode/
+
+# ---- Local-only work & hidden tests (never committed) ----
+tasks/
+backend/tests/
+scratch/
+FROMTEST/
+docs/PRIVATE/
+docs/fibo2_integration_blueprint.md
+
+# ---- Personal docs (kept local only) ----
+PLAN_ACCEL_QWEN.MD
+AGENTS.md
+ARCHITECTURE.md
+ARCHITECTURE_FR.md
+ELON.md
+Principles.md
+QWENROUTE.md
+coding.md
+LABX_SEO.md
+session-*.md
+
+# ---- OS / editor ----
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# ---- Logs ----
+*.log
+nohup.out
+# standalone app build outputs: staging runtimes and the assembled .app (multi-GB)
+packaging/build/
+packaging/dist/
+packaging/release/
+packaging/vendor/*/build/
+packaging/vendor/*/*.egg-info/
+packaging/dist/.metadata_never_index
+
+# transient output of tools/run-size-selector-render.mjs
+frontend/tools/.render-smoke/
+backend/data/prompt_cache.sqlite*
+
+# ---- Local build artifacts / scratch docs (never committed) ----
+# packaging/DiffusionBear-*-arm64.zip is a 500MB distributable rebuilt by
+# packaging/build_app.sh; it is output, not source. ALL_SHA256SUMS is generated
+# beside it and uploaded to the GitHub release, so it is per-release output too.
+packaging/DiffusionBear-*-arm64.zip
+packaging/DiffusionBear-*-arm64.dmg
+packaging/ALL_SHA256SUMS
+packaging/dist/
+
+# Local generated media and test outputs
+/generated/
+/output_edit*.png
+/bear_reference.png
+docs/FROM_TEST/
+docs/Comparaison040/backup-moss-bf16/
+docs/marketing/dist/
+docs/marketing/datasets/
+SUPERPOWERS_GUIDE.html
+
+# www.diffusionbear.com source lives in site/ (see site/.gitignore for the
+# media policy); it is deployed by hand with site/tools/deploy_ovh.sh.
+dailychallenge_pack/
+tools/fibo2/weights/
+tools/fibo2/output/
+tools/fibo2/lvladikov/
+tools/fibo2/*.png
+tools/kokoro_models/
+tools/build_tutorial_video.py
+tools/clean_subtitles.py
+tools/generate_kokoro_samples.py
+tools/generate_voice_samples.py
+tools/test_voices.sh
+docs/assets
+docs/images
+
+# macOS
+.DS_Store
+
+# Local administration / Discord setup (contains local tokens)
+discord/
+
+# Local raw screenshot staging
+docs/screenshots/0.3.9/
+
+.env
+.respan_key
+*.bak
+docs/seo/tmp*.mp4
+
+# Video production scratch artifacts (launch asset pipeline)
+**/build/
+**/*_silent.mp4
+**/__pycache__/
+**/*.pyc
+**/*.aiff
+
+# ---- Google Drive-backed promotional/media assets (do not recommit) ----
+# Raw promotional/media/workfiles are canonical in Google Drive under DiffusionBear-Assets/.
+site/raw/**/*.png
+site/raw/**/*.jpg
+site/raw/**/*.jpeg
+site/raw/**/*.webp
+site/raw/**/*.gif
+site/raw/**/*.mp4
+site/raw/**/*.mov
+site/raw/**/*.m4v
+site/raw/**/*.wav
+site/raw/**/*.mp3
+site/raw/**/*.aac
+site/raw/**/*.m4a
+site/raw/**/*.flac
+site/raw/**/*.pdf
+site/raw/**/*.zip
+docs/Comparaison040/**/*.png
+docs/Comparaison040/**/*.jpg
+docs/Comparaison040/**/*.jpeg
+docs/Comparaison040/**/*.webp
+docs/Comparaison040/**/*.gif
+docs/Comparaison040/**/*.mp4
+docs/Comparaison040/**/*.mov
+docs/Comparaison040/**/*.wav
+docs/Comparaison040/**/*.pdf
+docs/screenshots/**/*.png
+docs/screenshots/**/*.jpg
+docs/screenshots/**/*.jpeg
+docs/screenshots/**/*.webp
+docs/screenshots/**/*.gif
+docs/screenshots/**/*.mp4
+docs/screenshots/**/*.mov
+docs/screenshots/**/*.pdf
+
+site_export/publish/**/*.png
+site_export/publish/**/*.jpg
+site_export/publish/**/*.jpeg
+site_export/publish/**/*.webp
+site_export/publish/**/*.gif
+site_export/publish/**/*.mp4
+site_export/publish/**/*.mov
+site_export/publish/**/*.wav
+site_export/publish/**/*.pdf
+site_export/publish/**/*.zip
+docs/model-arena/**/*.png
+docs/model-arena/**/*.jpg
+docs/model-arena/**/*.webp
+docs/model-arena/**/*.gif
+docs/model-arena/**/*.mp4
+docs/model-arena/**/*.pdf
+docs/MOSS_Pipe/**/*.png
+docs/MOSS_Pipe/**/*.jpg
+docs/MOSS_Pipe/**/*.webp
+docs/MOSS_Pipe/**/*.gif
+docs/MOSS_Pipe/**/*.mp4
+docs/MOSS_Pipe/**/*.pdf
+docs/FIBO/**/*.png
+docs/FIBO/**/*.jpg
+docs/FIBO/**/*.webp
+docs/FIBO/**/*.gif
+docs/FIBO/**/*.mp4
+docs/FIBO/**/*.pdf
+docs/benchmarks/**/*.png
+docs/benchmarks/**/*.jpg
+docs/benchmarks/**/*.webp
+docs/benchmarks/**/*.gif
+docs/benchmarks/**/*.mp4
+docs/benchmarks/**/*.pdf
+docs/prospective/**/*.png
+docs/prospective/**/*.jpg
+docs/prospective/**/*.webp
+docs/prospective/**/*.gif
+docs/prospective/**/*.mp4
+docs/prospective/**/*.pdf
+docs/showcase/**/*.png
+docs/showcase/**/*.jpg
+docs/showcase/**/*.webp
+docs/showcase/**/*.gif
+docs/showcase/**/*.mp4
+docs/showcase/**/*.pdf
+comparison_optimized/images/
+site_export/supplemental_benchmarks/
+quant_test_*.png
